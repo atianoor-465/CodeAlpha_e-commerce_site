@@ -1,0 +1,16 @@
+{
+  "name": "codealpha-ecommerce-backend",
+  "version": "1.0.0",
+  "description": "Simple E-commerce backend built with Express.js for CodeAlpha internship task",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5"
+  }
+}

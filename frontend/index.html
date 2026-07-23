@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodeAlpha Shop — Home</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <div class="logo">CodeAlpha<span>Shop</span></div>
+    <form class="search-bar" id="search-form">
+      <input type="text" id="search-input" placeholder="Search products...">
+      <button type="submit">Search</button>
+    </form>
+    <nav class="nav-links" id="nav-links"></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Everything you need, all in one place</h1>
+    <p>Quality products, fast checkout, and a shopping cart that just works.</p>
+  </div>
+</section>
+
+<main class="container">
+  <div class="filters" id="filters">
+    <button class="filter-chip active" data-category="All">All</button>
+  </div>
+
+  <div id="product-grid" class="product-grid">
+    <div class="loading">Loading products...</div>
+  </div>
+</main>
+
+<footer class="site-footer">Built for the CodeAlpha Web Development Internship — Task 1: E-commerce Store</footer>
+
+<script src="js/api.js"></script>
+<script src="js/products.js"></script>
+</body>
+</html>
